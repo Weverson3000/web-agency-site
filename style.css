@@ -1,0 +1,22 @@
+body{
+  width: 1050px;
+  margin: auto;
+  
+
+}
+
+.carousel-caption{
+  background-color: rgb(240, 240, 240);
+  color: black !important;
+  border-radius: 50%;
+  box-shadow: 10px 5px 5px black;
+}
+
+.container{
+  margin: auto;
+  background: #F8F9FA
+  
+}
+.card{
+  margin-top: 20px;
+}
